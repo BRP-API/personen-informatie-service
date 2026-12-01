@@ -38,14 +38,14 @@ public static class PartnerMapper
     {
         if (ontbindingHuwelijkPartnerschap == null && inOnderzoek != null)
         {
-          ontbindingHuwelijkPartnerschap = new BrpDtos.GbaOntbindingHuwelijkPartnerschap();
+            ontbindingHuwelijkPartnerschap = new BrpDtos.GbaOntbindingHuwelijkPartnerschap();
         }
         return ontbindingHuwelijkPartnerschap == null
             ? null
             : new BrpApiDtos.OntbindingHuwelijkPartnerschap
             {
-              Datum = ontbindingHuwelijkPartnerschap.Datum?.Map(),
-              InOnderzoek = inOnderzoek.OntbondenPartnerInOnderzoek()
+                Datum = ontbindingHuwelijkPartnerschap.Datum?.Map(),
+                InOnderzoek = inOnderzoek.OntbondenPartnerInOnderzoek()
             };
     }
 
