@@ -10,7 +10,4 @@
 :!src/Brp.Shared.DtoMappers.Tests/*.*
 :!src/Brp.Shared.Validatie/*.*
 :!.docker/scripts/*.*
-:!.docker/db.yml
-:!.docker/db-ci.yml
-:!.docker/Dockerfile
 *
