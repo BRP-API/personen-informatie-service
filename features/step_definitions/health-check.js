@@ -1,6 +1,6 @@
 const { When, Then } = require('@cucumber/cucumber');
 
-When('een GET request wordt gedaan naar het health check endpoint van de Personen Informatie Service', async function () {
+When('een GET request wordt gedaan naar het health check endpoint van de Autorisatie en Protocollering Proxy', async function () {
   // parse the base URL from the apiUrl by extracting the protocol and host (without the path)
   const url = new URL(this.context.apiUrl);
   const baseUrl = `${url.protocol}//${url.host}`;
