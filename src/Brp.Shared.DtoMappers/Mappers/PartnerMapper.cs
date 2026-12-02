@@ -38,14 +38,14 @@ public static class PartnerMapper
     {
         if (ontbindingHuwelijkPartnerschap == null && inOnderzoek != null)
         {
-            ontbindingHuwelijkPartnerschap = new BrpDtos.GbaOntbindingHuwelijkPartnerschap();
+            ontbindingHuwelijkPartnerschap = new BrpDtos.GbaOntbindingHuwelijkPartnerschap { InOnderzoek = inOnderzoek };
         }
         return ontbindingHuwelijkPartnerschap == null
             ? null
             : new BrpApiDtos.OntbindingHuwelijkPartnerschap
             {
                 Datum = ontbindingHuwelijkPartnerschap.Datum?.Map(),
-                InOnderzoek = inOnderzoek.OntbondenPartnerInOnderzoek()
+                InOnderzoek = ontbindingHuwelijkPartnerschap.InOnderzoek.OntbondenPartnerInOnderzoek()
             };
     }
 
@@ -53,7 +53,7 @@ public static class PartnerMapper
     {
         if (aangaanHuwelijkPartnerschap == null && inOnderzoek != null)
         {
-            aangaanHuwelijkPartnerschap = new BrpDtos.GbaAangaanHuwelijkPartnerschap();
+            aangaanHuwelijkPartnerschap = new BrpDtos.GbaAangaanHuwelijkPartnerschap { InOnderzoek = inOnderzoek };
         }
         return aangaanHuwelijkPartnerschap == null
             ? null
@@ -62,7 +62,7 @@ public static class PartnerMapper
                 Datum = aangaanHuwelijkPartnerschap.Datum?.Map(),
                 Land = aangaanHuwelijkPartnerschap.Land.MapLand(),
                 Plaats = aangaanHuwelijkPartnerschap.Plaats.MapPlaats(),
-                InOnderzoek = inOnderzoek.AangaanHuwelijkPartnerschapInOnderzoek()
+                InOnderzoek = aangaanHuwelijkPartnerschap.InOnderzoek.AangaanHuwelijkPartnerschapInOnderzoek()
             };
     }
 
