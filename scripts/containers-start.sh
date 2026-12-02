@@ -2,7 +2,7 @@
 
 docker compose \
     -f .docker/db.yml \
-    -f .docker/gezag-mock.yml \
+    -f .docker/gezag-wiremock.yml \
     -f .docker/personen-data-service.yml \
     -f .docker/personen-informatie-service.yml \
     up -d --wait
