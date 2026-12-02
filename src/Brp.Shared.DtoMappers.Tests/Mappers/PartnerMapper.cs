@@ -6,7 +6,7 @@ namespace Brp.Shared.DtoMappers.Tests.Mappers;
 public class PartnerMapper
 {
     [Fact]
-    public void ShouldMapAangaanHuwelijkPartnerschapInOnderzoekForPartnerZonderAangaanHuwelijkPartnerschap()
+    public void ShouldMapAangaanHuwelijkPartnerschapInOnderzoek()
     {
         BrpDtos.GbaPartner input = new()
         {
