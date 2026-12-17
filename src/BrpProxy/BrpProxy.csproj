@@ -12,6 +12,8 @@
   <ItemGroup>
     <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
     <PackageReference Include="Ocelot" Version="25.0.2" />
+    <!-- transitief via Ocelot; vastgezet vanwege CVE-2026-133292 -->
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="certificates\" />
